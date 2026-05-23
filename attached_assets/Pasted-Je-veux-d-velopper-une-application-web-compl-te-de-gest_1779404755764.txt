@@ -1,0 +1,490 @@
+Je veux développer une application web complète de gestion de salle de sport (Gym Management System) avec :
+
+- Backend : Django + Django REST Framework
+- Frontend : Vue.js
+- Base de données : MySQL Workbench
+- API REST sécurisée
+- Architecture professionnelle et bien organisée
+- Le projet final doit être livré sous forme de fichier ZIP complet prêt à exécuter.
+
+========================================
+OBJECTIF DU PROJET
+========================================
+
+Créer une plateforme web moderne de gestion de salle de sport avec 3 types d’utilisateurs :
+
+1. Admin
+2. Coach
+3. Membre
+
+Chaque utilisateur doit avoir :
+- sa propre interface
+- ses permissions
+- son dashboard
+- ses fonctionnalités spécifiques
+
+Le projet doit être responsive, moderne et sécurisé.
+
+========================================
+TECHNOLOGIES OBLIGATOIRES
+========================================
+
+BACKEND :
+- Python
+- Django
+- Django REST Framework
+- JWT Authentication
+- MySQL
+
+FRONTEND :
+- Vue.js
+- Vue Router
+- Pinia ou Vuex
+- Axios
+- Bootstrap ou TailwindCSS
+
+BASE DE DONNÉES :
+- MySQL Workbench
+
+========================================
+ARCHITECTURE DU PROJET
+========================================
+
+Backend Django :
+- gym_backend/
+- apps/
+    - users/
+    - memberships/
+    - payments/
+    - classes/
+    - attendance/
+    - equipments/
+    - notifications/
+
+Frontend Vue.js :
+- src/
+    - views/
+    - components/
+    - router/
+    - store/
+    - services/
+    - layouts/
+
+========================================
+SYSTÈME D’AUTHENTIFICATION
+========================================
+
+Créer un système d’authentification complet avec JWT :
+
+Fonctionnalités :
+- Login
+- Logout
+- Register
+- Reset password
+- JWT token
+- Refresh token
+- Permissions par rôle
+
+Les rôles :
+
+1. ADMIN
+2. COACH
+3. MEMBER
+
+Créer un modèle User personnalisé dans Django.
+
+========================================
+INTERFACE ADMIN
+========================================
+
+L’administrateur peut :
+
+- Gérer les membres
+- Gérer les coachs
+- Gérer les abonnements
+- Gérer les paiements
+- Gérer les salles
+- Gérer les cours
+- Voir statistiques
+- Voir revenus
+- Ajouter équipements
+- Gérer maintenance
+- Export PDF/Excel
+- Voir présence des membres
+
+Dashboard Admin :
+- Total membres
+- Membres actifs
+- Revenus mensuels
+- Revenus annuels
+- Nombre de coachs
+- Nombre de cours
+- Graphiques statistiques
+
+========================================
+INTERFACE COACH
+========================================
+
+Le coach peut :
+
+- Voir ses membres
+- Voir planning
+- Créer séances
+- Ajouter programmes sportifs
+- Marquer présence
+- Voir progression membres
+- Gérer cours assignés
+
+Dashboard Coach :
+- Nombre de membres
+- Cours du jour
+- Planning
+- Statistiques
+
+========================================
+INTERFACE MEMBRE
+========================================
+
+Le membre peut :
+
+- Voir profil
+- Modifier profil
+- Voir abonnement
+- Voir date expiration
+- Réserver cours
+- Voir planning
+- Voir historique paiements
+- Voir programmes sportifs
+- Voir présence
+
+Dashboard membre :
+- Abonnement actif
+- Prochains cours
+- Historique activités
+- Notifications
+
+========================================
+GESTION DES ABONNEMENTS
+========================================
+
+Créer système complet :
+
+Types :
+- Mensuel
+- Trimestriel
+- Semestriel
+- Annuel
+
+Fonctionnalités :
+- Date début
+- Date expiration
+- Prix
+- Statut
+- Renouvellement
+- Alertes expiration
+
+========================================
+GESTION DES PAIEMENTS
+========================================
+
+Fonctionnalités :
+- Paiement abonnement
+- Historique paiements
+- Factures PDF
+- Reçus
+- Statut paiement
+
+Méthodes :
+- Cash
+- Carte bancaire
+
+========================================
+GESTION DES COURS
+========================================
+
+Cours :
+- Fitness
+- Musculation
+- Yoga
+- Cardio
+- Crossfit
+- Zumba
+
+Fonctionnalités :
+- Horaire
+- Coach assigné
+- Capacité
+- Réservation
+- Présence
+
+========================================
+GESTION DES ÉQUIPEMENTS
+========================================
+
+Fonctionnalités :
+- Ajouter équipement
+- Modifier équipement
+- État équipement
+- Maintenance
+- Historique réparations
+
+========================================
+SYSTÈME DE PRÉSENCE
+========================================
+
+Fonctionnalités :
+- Check-in
+- Check-out
+- Historique présence
+- QR code optionnel
+
+========================================
+NOTIFICATIONS
+========================================
+
+Créer système notifications :
+- Expiration abonnement
+- Nouveau cours
+- Confirmation paiement
+- Notifications dashboard
+
+========================================
+API REST DJANGO
+========================================
+
+Créer API REST complète :
+
+Endpoints :
+- /api/auth/
+- /api/members/
+- /api/coaches/
+- /api/classes/
+- /api/payments/
+- /api/memberships/
+- /api/attendance/
+- /api/equipments/
+
+Utiliser :
+- ViewSets
+- Serializers
+- Permissions
+- Pagination
+- Filtering
+- Search
+
+========================================
+BASE DE DONNÉES MYSQL
+========================================
+
+Créer toutes les tables nécessaires dans MySQL Workbench.
+
+Tables nécessaires :
+
+1. users
+- id
+- username
+- email
+- password
+- role
+- phone
+- address
+- photo
+- created_at
+
+2. coaches
+- id
+- user_id
+- specialty
+- salary
+- experience
+
+3. members
+- id
+- user_id
+- age
+- gender
+- weight
+- height
+- emergency_contact
+
+4. memberships
+- id
+- member_id
+- type
+- start_date
+- end_date
+- price
+- status
+
+5. payments
+- id
+- member_id
+- membership_id
+- amount
+- payment_method
+- payment_date
+- status
+
+6. classes
+- id
+- title
+- description
+- coach_id
+- date
+- start_time
+- end_time
+- capacity
+
+7. class_reservations
+- id
+- class_id
+- member_id
+- reservation_date
+
+8. attendance
+- id
+- member_id
+- check_in
+- check_out
+
+9. equipments
+- id
+- name
+- quantity
+- condition
+- maintenance_date
+
+10. notifications
+- id
+- user_id
+- title
+- message
+- is_read
+- created_at
+
+========================================
+INTERFACE FRONTEND VUE.JS
+========================================
+
+Créer :
+- UI moderne
+- Responsive design
+- Sidebar
+- Navbar
+- Dashboard cards
+- Charts
+- Tables dynamiques
+- Formulaires validation
+- Toast notifications
+- Protected routes
+
+Pages :
+- Login
+- Register
+- Dashboard Admin
+- Dashboard Coach
+- Dashboard Member
+- Members
+- Coaches
+- Classes
+- Payments
+- Memberships
+- Equipments
+- Attendance
+- Settings
+
+========================================
+SÉCURITÉ
+========================================
+
+Ajouter :
+- JWT Authentication
+- Protected APIs
+- Role permissions
+- CSRF protection
+- Password hashing
+- Validation backend/frontend
+
+========================================
+COMMANDES D’INSTALLATION
+========================================
+
+Donner toutes les commandes nécessaires étape par étape :
+
+BACKEND :
+- création environnement virtuel
+- installation Django
+- installation DRF
+- connexion MySQL
+- migrations
+- lancement serveur
+
+FRONTEND :
+- installation Vue.js
+- installation dépendances
+- lancement serveur Vue
+
+MYSQL :
+- création base de données
+- configuration MySQL Workbench
+- connexion Django → MySQL
+
+========================================
+CONFIGURATION MYSQL
+========================================
+
+Configurer Django avec MySQL :
+
+DATABASES = {
+    'default': {
+        'ENGINE': 'django.db.backends.mysql',
+        'NAME': 'gym_management',
+        'USER': 'root',
+        'PASSWORD': '',
+        'HOST': 'localhost',
+        'PORT': '3306',
+    }
+}
+
+========================================
+LIVRABLE FINAL
+========================================
+
+Je veux :
+
+1. Le projet complet sous forme de fichier ZIP
+2. Backend Django complet
+3. Frontend Vue.js complet
+4. Base de données MySQL
+5. Fichier requirements.txt
+6. package.json
+7. README.md détaillé
+8. Toutes les commandes d’installation
+9. Script SQL complet
+10. API REST fonctionnelle
+11. Interfaces modernes et professionnelles
+12. Code propre et bien commenté
+13. Structure professionnelle du projet
+14. Données de test
+15. Comptes de démonstration :
+    - admin/admin123
+    - coach/coach123
+    - member/member123
+
+========================================
+BONUS
+========================================
+
+Ajouter si possible :
+- Dark mode
+- Charts avec Chart.js
+- Export PDF
+- Email notifications
+- QR Code présence
+- Docker
+- Swagger API documentation
+- Pagination
+- Recherche dynamique
+- Filtres avancés
+
+Le projet doit être professionnel, moderne, sécurisé, bien structuré et prêt pour production.

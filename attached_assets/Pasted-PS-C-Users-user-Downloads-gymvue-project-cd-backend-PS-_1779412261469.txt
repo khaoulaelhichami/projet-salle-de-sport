@@ -1,0 +1,85 @@
+PS C:\Users\user\Downloads\gymvue-project> cd backend
+PS C:\Users\user\Downloads\gymvue-project\backend> MYSQL_HOST=localhost
+>> MYSQL_DATABASE=gymvue_db
+>> MYSQL_USER=root
+>> MYSQL_PASSWORD=your_mysql_password
+>> MYSQL_PORT=3306
+MYSQL_HOST=localhost : Le terme «
+MYSQL_HOST=localhost» n'est pas reconnu comme 
+nom d'applet de commande, fonction, fichier de 
+script ou programme exécutable. Vérifiez 
+l'orthographe du nom, ou si un chemin d'accès 
+existe, vérifiez que le chemin d'accès est 
+correct et réessayez.
+Au caractère Ligne:1 : 1
++ MYSQL_HOST=localhost
++ ~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (M 
+   YSQL_HOST=localhost:String) [], CommandNotFo  
+  undException
+    + FullyQualifiedErrorId : CommandNotFoundExc 
+   eption
+ 
+MYSQL_DATABASE=gymvue_db : Le terme «
+MYSQL_DATABASE=gymvue_db» n'est pas reconnu 
+comme nom d'applet de commande, fonction, 
+fichier de script ou programme exécutable. 
+Vérifiez l'orthographe du nom, ou si un chemin 
+d'accès existe, vérifiez que le chemin d'accès 
+est correct et réessayez.
+Au caractère Ligne:2 : 1
++ MYSQL_DATABASE=gymvue_db
++ ~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (M 
+   YSQL_DATABASE=gymvue_db:String) [], CommandN  
+  otFoundException
+    + FullyQualifiedErrorId : CommandNotFoundExc 
+   eption
+ 
+MYSQL_USER=root : Le terme «MYSQL_USER=root» 
+n'est pas reconnu comme nom d'applet de 
+commande, fonction, fichier de script ou 
+programme exécutable. Vérifiez l'orthographe du 
+nom, ou si un chemin d'accès existe, vérifiez 
+que le chemin d'accès est correct et réessayez.
+Au caractère Ligne:3 : 1
++ MYSQL_USER=root
++ ~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (M 
+   YSQL_USER=root:String) [], CommandNotFoundEx  
+  ception
+    + FullyQualifiedErrorId : CommandNotFoundExc 
+   eption
+ 
+MYSQL_PASSWORD=your_mysql_password : Le terme «
+MYSQL_PASSWORD=your_mysql_password» n'est pas 
+reconnu comme nom d'applet de commande, 
+fonction, fichier de script ou programme 
+exécutable. Vérifiez l'orthographe du nom, ou si 
+un chemin d'accès existe, vérifiez que le chemin 
+d'accès est correct et réessayez.
+Au caractère Ligne:4 : 1
++ MYSQL_PASSWORD=your_mysql_password
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (M 
+   YSQL_PASSWORD=your_mysql_password:String) []  
+  , CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundExc 
+   eption
+ 
+MYSQL_PORT=3306 : Le terme «MYSQL_PORT=3306» 
+n'est pas reconnu comme nom d'applet de 
+commande, fonction, fichier de script ou 
+programme exécutable. Vérifiez l'orthographe du 
+nom, ou si un chemin d'accès existe, vérifiez 
+que le chemin d'accès est correct et réessayez.
+Au caractère Ligne:5 : 1
++ MYSQL_PORT=3306
++ ~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (M 
+   YSQL_PORT=3306:String) [], CommandNotFoundEx  
+  ception
+    + FullyQualifiedErrorId : CommandNotFoundExc 
+   eption
+ 
+PS C:\Users\user\Downloads\gymvue-project\backend> 

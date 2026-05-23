@@ -1,0 +1,8 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "CYERdUNvNAjZJqA3LA7CF"
+uri = "file://gymvue-project.zip"
+type = "unspecified"
+title = "GymVue — Full Project Source Code"
